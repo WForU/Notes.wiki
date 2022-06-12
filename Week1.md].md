@@ -7,6 +7,7 @@
 * Running the installer and defining the installation options
 
 For example : 
+
 ![](https://github.com/WForU/Notes/blob/main/CreateVM.webp)
 
 ![](https://github.com/WForU/Notes/blob/main/VM.jpg)
