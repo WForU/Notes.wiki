@@ -1,10 +1,10 @@
-* **If you see there's "=" sign it might be base 64 code (there's other base code and 64 is the common one)**
+* If you see there's "=" sign it might be base 64 code (there's other base code and 64 is the common one)
 
-* **You can decode how many times you want, if you don't understand you can decode it again**
+* You can decode how many times you want, if you don't understand you can decode it again
 
-* **You can use $ echo path to show all the path**
+* You can use $ echo path to show all the path
 
-* **"Which" is only for executable file**
+* "Which" is only for executable file
 
 ***
 
