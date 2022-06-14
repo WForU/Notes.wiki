@@ -20,26 +20,22 @@
 
 * ``` egrep root | user | tom ``` means match the name root, user, or tom
 
+* ``` grep ``` can read from file
 
 * Wildcard is a regular expression used to match the file name to express the content of the file
-
-* Grep can read from file
-
-
-***
-
-
 
 In normal mode you can't do anything, if you want to add something you can type "i,o,a" to enter the edit mode and press "esc" to exit the edit mode
 
 If you want to add some command you can type ":" and press "esc" to exit command mode
 
-Command
+* ``` w  ``` : write
 
-* w : write
+* ``` q ``` : quit
 
-* q : quit
+* ``` wq ``` : write and quit
 
-* wq : write and quit
+* ``` q! ``` : quit and give up modified things
 
-* q! : quit and give up modified things
+
+
+
