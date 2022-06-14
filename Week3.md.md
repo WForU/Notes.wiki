@@ -11,11 +11,11 @@
 
 ## How To Install and Run Apache
 
-* type yum install httpd
-* type systemctl start httpd
-* then systemctl enable httpd.service
-* then reload the firewall simply type firewall-cmd --reload
-* if you want to check the status you can type systemctl status httpd
+1. type yum install httpd
+2. type systemctl start httpd
+3. then systemctl enable httpd.service
+4. then reload the firewall simply type firewall-cmd --reload
+5. if you want to check the status you can type systemctl status httpd
 
 Ex : 
 
