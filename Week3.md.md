@@ -1,13 +1,11 @@
-<h1>enp0s3</h1>
+<h1>Connecting Putty To VirtualBox</h1>
 
-* enp0s3 stands for **ethernet network peripheral**, The network interface name as a string. The “en” stands for ethernet, “p0” is the bus number of the ethernet card, and “s3” is the slot number.
-* lo : The network interface name as a string
-* <BROADCAST,MULTICAST,UP,LOWER_UP> : This interface supports broad and multicasting, and the interface is up. The hardware layer of the network (layer one) is also UP.
-* mtu 1500 : The maximum transfer unit this interface supports.
-
-Ex : 
-
-![](https://github.com/WForU/Notes/blob/main/enp0s3.jpg)
+1. Run VirtualBox, make sure VM is powered off
+2. Click setting icon, click network, and change network adapter from bridged adapter to NAT.
+3. Go to ‘Adapter 2’ tab and tick ‘Enable Network Adapter’. Select Attached to: ‘Host-only adapter’ from the drop-down list. Click OK. Note: Host-only adapter creates a virtual network interface on the host to facilitate the connectivity among virtual machines and the host
+4. Starts the VM, then check your IP Address
+5. After you get your IP Adress open Putty, and add new session configuration to connect to your VM
+6. Click "Open" to start a new session to your VM
 
 <h1>Apache</h1>
 
