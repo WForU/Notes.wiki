@@ -1,10 +1,12 @@
-<h1>How To Download VirtualBox</h1>
+<h1>Notes</h1>
+
+## How To Download VirtualBox
 
 **How To Set Up VB?**
 
-* Enabling CPU virtualization feature
-* Downloading the VirtualBox installer
-* Running the installer and defining the installation options
+1. Enabling CPU virtualization feature
+2. Downloading the VirtualBox installer
+3. Running the installer and defining the installation options
 
 For example : 
 
