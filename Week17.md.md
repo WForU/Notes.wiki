@@ -4,6 +4,12 @@
 
 * ``` #? ``` : show the result for the previous command. 0 : succes, others : fail
 
+* ``` set ``` : it can be used to display the system's environment brightening and its own defined variables
+
+* ``` env ``` : to display the system environmental variables 
+
+* ``` su - ``` : it's the same command as su but this one have a different environmental variables
+
 
 ***
 
