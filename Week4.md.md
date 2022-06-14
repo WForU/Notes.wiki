@@ -1,4 +1,6 @@
-<h1>How To Recover Root Password?</h1>
+<h1>Notes</h1>
+
+## How To Recover Root Password?
 
 **Step 1: Boot to Recovery Mode**
 
