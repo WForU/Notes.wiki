@@ -1,4 +1,12 @@
-<h1>Connecting Putty To VirtualBox</h1>
+<h1>Notes</h1>
+
+* Application : we users using an application
+
+* Shell : shell will translate it
+
+* Kernel : adjust and then execute it
+
+## Connecting Putty To VirtualBox
 
 1. Run VirtualBox, make sure VM is powered off
 2. Click setting icon, click network, and change network adapter from bridged adapter to NAT.
@@ -7,7 +15,6 @@
 5. After you get your IP Adress open Putty, and add new session configuration to connect to your VM
 6. Click "Open" to start a new session to your VM
 
-<h1>Apache</h1>
 
 ## How To Install and Run Apache
 
